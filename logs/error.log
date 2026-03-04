@@ -1,0 +1,62 @@
+[2025-10-07 13:56:12] ERROR: Error al bloquear boletos: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`rifaslapaz`.`boletos`, CONSTRAINT `boletos_ibfk_1` FOREIGN KEY (`orden_id`) REFERENCES `ordenes` (`id`) ON DELETE SET NULL) | file: BoletoModel.php | line: 83 | full_path: C:\xampp\htdocs\models\BoletoModel.php
+[2025-10-07 14:01:01] ERROR: Orden no existe al bloquear boletos | orden_id: 0 | numeros: ["000001"] | file: BoletoModel.php | line: 23 | full_path: C:\xampp\htdocs\models\BoletoModel.php
+[2025-10-07 14:08:31] ERROR: Orden no existe al bloquear boletos | orden_id: 0 | numeros: ["000001"] | file: BoletoModel.php | line: 23 | full_path: C:\xampp\htdocs\models\BoletoModel.php
+[2025-10-07 14:16:45] WARNING: Fallback id de orden por codigo_orden | id: 2 | codigo: AEEEE9B8C9
+[2025-10-07 14:19:07] WARNING: Fallback id de orden por codigo_orden | id: 1 | codigo: 955F61B1C7
+[2025-10-07 20:19:21] ERROR: Manual 500 Error: Error al ejecutar el controlador: No se pudo establecer conexión con la base de datos | file: index.php | line: 0 | full_path: /index.php
+[2025-10-07 20:19:30] ERROR: Manual 500 Error: Error al ejecutar el controlador: No se pudo establecer conexión con la base de datos | file: index.php | line: 0 | full_path: /index.php
+[2025-10-07 20:22:01] ERROR: Manual 500 Error: Error al ejecutar el controlador: No se pudo establecer conexión con la base de datos | file: index.php | line: 0 | full_path: /index.php
+[2025-10-08 11:16:53] WARNING: Fallback id de orden por codigo_orden | id: 1 | codigo: 2EE0F83A5D
+[2025-10-08 11:17:40] WARNING: Fallback id de orden por codigo_orden | id: 2 | codigo: 69E7597B51
+[2025-10-08 11:18:43] WARNING: Fallback id de orden por codigo_orden | id: 3 | codigo: 0F55A4E291
+[2025-10-08 11:19:14] WARNING: Fallback id de orden por codigo_orden | id: 4 | codigo: FC986CA93B
+[2025-10-08 12:27:10] ERROR: Method Not Allowed: GET. Allowed: POST | current_method: GET | allowed_methods: ["POST"] | user_agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 | ip: 189.199.71.6 | file: index.php | line: 0 | full_path: /index.php
+[2026-03-04 00:18:16] ERROR: Manual 500 Error: Error al ejecutar el controlador: No se pudo establecer conexión con la base de datos | file: index.php | line: 0 | full_path: /index.php
+[2026-03-04 00:48:46] ERROR: Uncaught Exception: syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" | exception_class: ParseError | trace: #0 /var/www/html/controllers/KitController.php(32): View->render()
+#1 /var/www/html/libs/app.php(106): KitController->index()
+#2 /var/www/html/libs/app.php(32): App->executeController()
+#3 /var/www/html/libs/app.php(16): App->route()
+#4 /var/www/html/index.php(14): App->__construct()
+#5 {main} | file: view.php | line: 331 | full_path: /var/www/html/views/Kit/view.php
+[2026-03-04 00:48:49] ERROR: Uncaught Exception: syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" | exception_class: ParseError | trace: #0 /var/www/html/controllers/KitController.php(32): View->render()
+#1 /var/www/html/libs/app.php(106): KitController->index()
+#2 /var/www/html/libs/app.php(32): App->executeController()
+#3 /var/www/html/libs/app.php(16): App->route()
+#4 /var/www/html/index.php(14): App->__construct()
+#5 {main} | file: view.php | line: 331 | full_path: /var/www/html/views/Kit/view.php
+[2026-03-04 00:51:35] ERROR: Uncaught Exception: syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" | exception_class: ParseError | trace: #0 /var/www/html/controllers/KitController.php(32): View->render()
+#1 /var/www/html/libs/app.php(106): KitController->index()
+#2 /var/www/html/libs/app.php(32): App->executeController()
+#3 /var/www/html/libs/app.php(16): App->route()
+#4 /var/www/html/index.php(14): App->__construct()
+#5 {main} | file: view.php | line: 542 | full_path: /var/www/html/views/Kit/view.php
+[2026-03-04 00:51:35] ERROR: Uncaught Exception: syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" | exception_class: ParseError | trace: #0 /var/www/html/controllers/KitController.php(32): View->render()
+#1 /var/www/html/libs/app.php(106): KitController->index()
+#2 /var/www/html/libs/app.php(32): App->executeController()
+#3 /var/www/html/libs/app.php(16): App->route()
+#4 /var/www/html/index.php(14): App->__construct()
+#5 {main} | file: view.php | line: 542 | full_path: /var/www/html/views/Kit/view.php
+[2026-03-04 00:51:36] ERROR: Uncaught Exception: syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" | exception_class: ParseError | trace: #0 /var/www/html/controllers/KitController.php(32): View->render()
+#1 /var/www/html/libs/app.php(106): KitController->index()
+#2 /var/www/html/libs/app.php(32): App->executeController()
+#3 /var/www/html/libs/app.php(16): App->route()
+#4 /var/www/html/index.php(14): App->__construct()
+#5 {main} | file: view.php | line: 542 | full_path: /var/www/html/views/Kit/view.php
+[2026-03-04 00:51:37] ERROR: Uncaught Exception: syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" | exception_class: ParseError | trace: #0 /var/www/html/controllers/KitController.php(32): View->render()
+#1 /var/www/html/libs/app.php(106): KitController->index()
+#2 /var/www/html/libs/app.php(32): App->executeController()
+#3 /var/www/html/libs/app.php(16): App->route()
+#4 /var/www/html/index.php(14): App->__construct()
+#5 {main} | file: view.php | line: 542 | full_path: /var/www/html/views/Kit/view.php
+[2026-03-04 00:56:05] ERROR: Uncaught Exception: syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" | exception_class: ParseError | trace: #0 /var/www/html/controllers/KitController.php(32): View->render()
+#1 /var/www/html/libs/app.php(106): KitController->index()
+#2 /var/www/html/libs/app.php(32): App->executeController()
+#3 /var/www/html/libs/app.php(16): App->route()
+#4 /var/www/html/index.php(14): App->__construct()
+#5 {main} | file: view.php | line: 542 | full_path: /var/www/html/views/Kit/view.php
+[2026-03-04 00:56:07] ERROR: Uncaught Exception: syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" | exception_class: ParseError | trace: #0 /var/www/html/controllers/KitController.php(32): View->render()
+#1 /var/www/html/libs/app.php(106): KitController->index()
+#2 /var/www/html/libs/app.php(32): App->executeController()
+#3 /var/www/html/libs/app.php(16): App->route()
+#4 /var/www/html/index.php(14): App->__construct()
+#5 {main} | file: view.php | line: 542 | full_path: /var/www/html/views/Kit/view.php
